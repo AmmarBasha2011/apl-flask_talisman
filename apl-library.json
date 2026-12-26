@@ -1,20 +1,21 @@
 {
- "name": "flask_talisman",
- "package": "flask-talisman",
- "version": "1.0.0",
- "title": "مكتبة flask_talisman للغة APL",
- "description": "مكتبة flask_talisman للغة APL. كلمات عربية للغة APL تلف حزمة flask_talisman.",
- "entry": "flask_talisman_funcs.py",
- "license": "PSF-2.0",
- "python": ">=3.9",
- "requires": [
-  "flask-talisman"
- ],
- "libraries": [],
- "keywords": [
-  "apl",
-  "arabic",
-  "flask_talisman"
- ],
- "homepage": "https://github.com/AmmarBasha2011/apl-flask_talisman"
+  "name": "flask_talisman",
+  "package": "flask-talisman",
+  "version": "1.0.0",
+  "title": "مكتبة flask_talisman للغة APL",
+  "description": "مكتبة flask_talisman للغة APL. كلمات عربية للغة APL تلف حزمة flask_talisman. محتاجة flask بتتسطّب مع المكتبة.",
+  "entry": "flask_talisman_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "flask-talisman",
+    "flask"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "flask_talisman"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-flask_talisman"
 }
